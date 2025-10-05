@@ -1,0 +1,23 @@
+# Helm
+*.tgz
+charts/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+secrets/
+*.key
+*.pem
+
+# Temporary files
+*.tmp
+*.temp

@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-datasources
+  namespace: monitoring
+data:
+  datasources.yaml: |
+    apiVersion: 1
+    datasources:
+    - name: Prometheus
+      type: {{ .Values.datasources.prometheus.type }}
+      url: {{ .Values.datasources.prometheus.url }}
+      access: proxy
+      isDefault: true

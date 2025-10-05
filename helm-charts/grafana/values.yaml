@@ -1,0 +1,27 @@
+replicaCount: 1
+
+image:
+  repository: grafana/grafana
+  tag: 10.0.0
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 3000
+
+resources:
+  limits:
+    cpu: 200m
+    memory: 256Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+admin:
+  user: admin
+  password: admin
+
+datasources:
+  prometheus:
+    url: http://prometheus:9090
+    type: prometheus
